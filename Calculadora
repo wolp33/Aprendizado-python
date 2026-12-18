@@ -1,0 +1,54 @@
+numero1 = int(input("Digite o numero 1 para abrir a calculadora:"))
+
+while True:
+    if numero1  != 0:
+        print("numero invalido, tente novamente")
+        numero1 = int(input("Digite o numero 1 para abrir a calculadora:"))
+    elif numero1 == 0:
+        print("Calculadora")
+        print("\n" """
+somar        -1
+subtrair     -2
+multiplicar  -3
+Dividir      -4
+Sair         -5
+        """ "\n")
+        opcao = int(input("\nDigite a opçao desejada:"))
+
+        if  opcao == 1:
+         print("Digite o numero que deseja somar")
+         soma1 = int(input("Digite o primeiro numero:"))
+         soma2 = int(input("Digite o segundo Numero:"))
+         soma3 = soma1 + soma2
+         print(f"\n O Resultado da soma e de {soma3}\n")
+
+
+
+        elif opcao == 2:
+         print("Digite o numero que deseja subtrair")
+         sub1 = int(input("Digite o primeiro numero"))
+         sub2 = int(input("Digite o segundo numero"))
+         sub3 = sub1 - sub2
+         print(f"\n O Resultado da subtração e de {sub3}\n")
+
+        elif opcao == 3:
+         print("Digite o numero que deseja Multiplicar")
+         
+         mult1 = int(input("Digite o primeiro numero"))
+         mult2 = int(input("Digite o segundo numero"))
+         mult3 = mult1 * mult2
+         print(f"\n O Resultado da Multiplicação e de {mult3}\n")
+
+        elif opcao == 4:
+         print("Digite o numero que deseja Dividir:")
+         div1 = int(input("Digite o primeiro numero"))
+         div2 = int(input("Digite o segundo numero"))
+         div3 = div1 / div2
+         print(f"\n o Resultado da Divisão e de {div3}\n")
+
+        elif opcao == 5:
+         print("\nSaindo da calculadora")
+         break
+
+        else :
+           print("opçao invalida, tente novamente")
