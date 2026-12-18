@@ -1,0 +1,21 @@
+import random
+
+numero1 = int(input("Adivinhe o numero de 1 a 100: "))
+tentativas = 1
+numero2 = int(random.randint(1, 100))
+
+while True:
+    if numero1 == numero2:
+        print(f"Voce acertou o numero, {numero1} com {tentativas} tentativas")
+        break
+    elif numero1 > numero2 :
+        print(f"o numero  e menor que {numero1}")
+        print(f"tentativa: {tentativas}")
+        tentativas += 1 
+        numero1 = int(input("tente novamente:"))
+
+    elif numero1 < numero2 :
+        print(f"o numero e maior que {numero1}")
+        print(f"tentativas: {tentativas}")
+        tentativas += 1 
+        numero1 = int(input("tente novamente:"))
