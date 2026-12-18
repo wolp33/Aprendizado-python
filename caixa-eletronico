@@ -1,0 +1,35 @@
+email = "junio@test.com"
+senha = "123456"
+print("\nDigite seu email e senha pra acessar caixa eletronico")
+email1 = input("\nDigite seu email:")
+senha1 = input("\nDigite sua senha:")
+saldo = 1000
+
+
+while email != email1 or senha != senha1 :
+    print("email ou senha incorretas, tente novamente")
+    email1 = input("\nDigite seu email:")
+    senha1 = input("\nDigite sua senha:")
+while email == email1 and senha == senha1 :
+    print(f"conta Bancaria de {email}")
+    print(f"saldo atual: {saldo}")
+    print(" Sacar     - 1")
+    print(" Depositar - 2")
+    print(" sair      - 3")
+    opcao = int(input("Digite a opçao desejada:"))
+    if opcao == 1 :
+        sacar =int(input("Digite o valor que deseja sacar:"))
+        if sacar <= saldo :
+            saldo -= sacar
+            print(f"\nsaque realizado com sucesso, seu saldo atual e de {saldo}")
+        else:
+            print(f"\nsaldo insuficente, seu saldo atual e de {saldo}")
+    elif opcao == 2 :
+        depositar = int(input("Digite o valor que deseja Depoitar:"))
+        saldo += depositar
+        print(f"\nDeposito realizado com sucesso, seu saldo atual e de {saldo}")
+    elif opcao == 3 :
+        print("\nsaindo do caixa eletronica")
+        break
+    else:
+        print("\nopçao invalida, tente novamente")
