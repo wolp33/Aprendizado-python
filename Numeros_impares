@@ -1,0 +1,15 @@
+# Altere esse valor para calcular a soma de diferentes quantidades de números ímpares
+n = int(input("Digite a quantidade de números ímpares que deseja somar: ")) 
+
+
+soma = 0
+numeros_impares = 0
+
+while True:
+    if numeros_impares < n:
+        contador = 2 * numeros_impares + 1
+        numeros_impares += 1
+        print(f"{contador}")
+        soma += contador
+    else:
+        print(f"A soma dos numeros Impares e {soma}")
